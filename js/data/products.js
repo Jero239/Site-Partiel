@@ -17,7 +17,7 @@ window.FIAMA = window.FIAMA || {};
   /* Caractéristiques communes aux deux bouteilles (photos packaging du Doc + brief) */
   const bottleSpecs = (verre) => [
     ["Contenance", "75 cl"],
-    ["Bouteille", `Verre cannelé ${verre}, « fiama » en relief`],
+    ["Bouteille", `Verre cannelé ${verre}, logo « fiama » doré`],
     ["Dimensions", "≈ 30 cm de haut, ≈ 10 cm de diamètre"],
     ["Bouchons", "Bouchon eau pétillante, et bouchon diffuseur pour la seconde vie"],
     ["L’eau", "Eau minérale pétillante, produite en France, sans sucre"],
@@ -35,18 +35,18 @@ window.FIAMA = window.FIAMA || {};
       price: 129,          // dans la fourchette du brief : 0,80 à 1,50 €
       priceDraft: false,
       tone: "bordeaux",
-      short: "La bouteille en verre cannelé teinté bordeaux, « fiama » en relief.",
+      short: "La bouteille en verre cannelé teinté bordeaux, logo « fiama » doré.",
       description: [
         "Une eau pétillante de qualité pour accompagner les repas, dans une bouteille élégante qui participe à la décoration de la table.",
         "Une fois vide, elle accueille le bouchon diffuseur et des bâtonnets : une seconde vie, pleine de sens.",
       ],
       image: IMG + "bordeaux-packshot.webp",
-      imageAlt: "Bouteille fiama en verre cannelé bordeaux, bouchon bordeaux, posée sur une table claire",
+      imageAlt: "Bouteille fiama en verre cannelé bordeaux, capsule dorée, sur fond beige",
       imageHover: IMG + "bordeaux-diffuseur-seul.webp",
       imageHoverAlt: "La même bouteille transformée en diffuseur, avec des bâtonnets",
       gallery: [
         [IMG + "bordeaux-packshot.webp", "La bouteille verre bordeaux"],
-        [IMG + "bordeaux-relief.webp", "Le nom fiama en relief dans le verre"],
+        [IMG + "bordeaux-relief.webp", "Le logo fiama doré sur le verre"],
         [IMG + "bordeaux-bouchons.webp", "Le bouchon eau pétillante et le bouchon diffuseur"],
         [IMG + "bordeaux-col-diffuseur.webp", "Le bouchon diffuseur et ses bâtonnets"],
         [IMG + "bordeaux-diffuseur-seul.webp", "La bouteille devenue diffuseur"],
@@ -68,12 +68,12 @@ window.FIAMA = window.FIAMA || {};
         "Une fois vide, elle accueille le bouchon diffuseur et des bâtonnets : une seconde vie, pleine de sens.",
       ],
       image: IMG + "cristal-packshot.webp",
-      imageAlt: "Bouteille fiama en verre cannelé transparent, bouchon bordeaux",
+      imageAlt: "Bouteille fiama en verre cannelé transparent, capsule dorée",
       imageHover: IMG + "cristal-diffuseur-seul.webp",
       imageHoverAlt: "La même bouteille transformée en diffuseur, avec des bâtonnets",
       gallery: [
         [IMG + "cristal-packshot.webp", "La bouteille verre clair"],
-        [IMG + "cristal-relief.webp", "Le nom fiama en relief dans le verre"],
+        [IMG + "cristal-relief.webp", "Le logo fiama doré sur le verre"],
         [IMG + "cristal-bouchons.webp", "Le bouchon eau pétillante et le bouchon diffuseur"],
         [IMG + "cristal-col-diffuseur.webp", "Le bouchon diffuseur et ses bâtonnets"],
         [IMG + "cristal-diffuseur-seul.webp", "La bouteille devenue diffuseur"],
