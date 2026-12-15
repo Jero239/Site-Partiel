@@ -89,3 +89,31 @@
     });
   }
 })();
+
+/* Boucle muette du stand de Noël : lecture auto quand elle est visible,
+   jamais si l'utilisateur réduit les animations, bouton lecture / pause. */
+(() => {
+  const video = document.querySelector("[data-loop-video]");
+  const btn = document.querySelector("[data-loop-toggle]");
+  if (!video || !btn) return;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let userPaused = reduce;
+  const sync = () => {
+    const playing = !video.paused;
+    btn.textContent = playing ? "Mettre en pause" : "Lire l’animation";
+    btn.setAttribute("aria-pressed", String(playing));
+  };
+  video.addEventListener("play", sync);
+  video.addEventListener("pause", sync);
+  btn.addEventListener("click", () => {
+    if (video.paused) { userPaused = false; video.play().catch(() => {}); }
+    else { userPaused = true; video.pause(); }
+  });
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(([e]) => {
+      if (e.isIntersecting && !userPaused) video.play().catch(() => {});
+      else if (!e.isIntersecting) video.pause();
+    }, { threshold: 0.35 }).observe(video);
+  }
+  sync();
+})();

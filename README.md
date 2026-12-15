@@ -12,7 +12,7 @@ Si le navigateur bloque les fichiers locaux (Opera installé en « snap » sous 
 
 | Fichier | Contenu |
 | --- | --- |
-| `index.html` | Accueil : héros, la marque, « Une bouteille, deux vies », les deux teintes de verre, le pack et son coffret cadeau, toutes les fêtes, le film publicitaire, lancement |
+| `index.html` | Accueil : héros, la marque, « Une bouteille, deux vies », les deux teintes de verre, le pack et son coffret cadeau, toutes les fêtes, le film publicitaire, l’animation du stand de Noël, lancement |
 | `boutique.html` | Les trois produits, avec photos, descriptions, prix et ajout au panier |
 | `produit.html?id=…` | Fiche produit (galerie, description, caractéristiques, seconde vie) |
 | `offres.html` | Nos offres : le pack (4 bouteilles + 2 bougies) et, à part, le coffret cadeau (1 bouteille + bâtonnets et liquide parfumé), son contenu, son mode d’emploi, ses détails |
@@ -39,7 +39,7 @@ js/
   pages/            scripts propres à chaque page
 assets/
   brand/            logo (clair et foncé) et favicon
-  video/            film publicitaire (MP4, 1 min 16) et son image d’affiche
+  video/            film publicitaire (MP4, 1 min 16), boucle du stand de Noël (1 min, sans son) et leurs images d’affiche
   img/produits/     photos de la bouteille (onglet Identité & packaging du Google Doc)
   img/ambiance/     photos d’ambiance (provisoires)
   icons/            illustrations du kit parfumé (provisoires)
