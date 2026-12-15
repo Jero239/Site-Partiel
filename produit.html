@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiche produit, fiama eau pétillante</title>
+  <meta name="description" content="Fiche produit fiama : photos, description, caractéristiques et ajout au panier.">
+  <meta name="theme-color" content="#F7F1E6">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <script>
+    document.documentElement.classList.add("js");
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion-ok");
+  </script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/motion.css">
+  <link rel="stylesheet" href="css/pages/shop.css">
+</head>
+<body data-page="boutique">
+  <div data-site-header></div>
+
+  <!-- Le contenu est rempli par js/pages/product.js à partir de js/data/products.js -->
+  <main id="contenu" data-product-page></main>
+
+  <div data-site-footer></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui/layout.js"></script>
+  <script src="js/ui/cart-ui.js"></script>
+  <script src="js/pages/product.js"></script>
+  <script src="js/ui/motion.js"></script>
+</body>
+</html>

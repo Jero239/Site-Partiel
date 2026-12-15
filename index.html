@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>fiama, eau pétillante</title>
+  <meta name="claude:search" content="Site e-commerce de démonstration pour une marque d’eau minérale pétillante en bouteille de verre cannelé. On y parcourt l’accueil, la boutique, les fiches produits, un pack de quatre bouteilles et deux bougies accompagné d’un coffret cadeau diffuseur et un panier qui garde les articles. Fond ivoire et bordeaux, cadres en arche, détails dorés. Boutique en ligne, prototype frontend.">
+  <meta name="description" content="fiama, eau minérale pétillante produite en France, dans une bouteille en verre cannelé qui décore la table puis devient diffuseur de parfum.">
+  <meta name="theme-color" content="#641C2B">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <script>
+    document.documentElement.classList.add("js");
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion-ok");
+  </script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/motion.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+</head>
+<body data-page="accueil" data-header="clair">
+  <div data-site-header></div>
+
+  <main id="contenu">
+
+    <!-- 1. HÉROS ------------------------------------------------------------>
+    <section class="hero on-brand" aria-labelledby="hero-titre">
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <h1 id="hero-titre" class="hero__title" data-split>Faire pétiller les instants qui nous rapprochent.</h1>
+          <p class="lede hero__lede" data-reveal style="--delay:450ms">
+            Une eau minérale pétillante, fraîche et raffinée, dans une bouteille en verre qui décore la table, puis parfume la maison.
+          </p>
+          <div class="hero__actions" data-reveal style="--delay:600ms">
+            <a class="btn btn--light" href="offres.html">Découvrir le pack et son coffret</a>
+            <a class="link" href="boutique.html">Voir la boutique</a>
+          </div>
+        </div>
+
+        <figure class="hero__visual">
+          <div class="arch-frame">
+            <div class="arch hero__arch" data-reveal="arch">
+              <img class="hero__img" data-parallax="0.07" src="assets/img/produits/bordeaux-packshot.webp" alt="Bouteille fiama en verre cannelé bordeaux, le nom en relief dans le verre" width="460" height="792" fetchpriority="high">
+              <canvas class="hero__bubbles" aria-hidden="true"></canvas>
+            </div>
+          </div>
+          <figcaption class="hero__caption script">verre cannelé, 75 cl</figcaption>
+        </figure>
+      </div>
+
+      <div class="wrap">
+        <ul class="hero__facts" role="list">
+          <li>Eau minérale pétillante</li>
+          <li>Produite en France</li>
+          <li>Sans sucre, sans alcool</li>
+          <li>Lancement pour Noël 2027</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 2. LA MARQUE --------------------------------------------------------->
+    <section class="manifesto section" id="marque" aria-labelledby="marque-titre">
+      <div class="wrap">
+        <p class="manifesto__quote" data-scrub-words>L’exceptionnel n’a pas besoin d’alcool pour pétiller.</p>
+
+        <div class="manifesto__grid">
+          <figure class="manifesto__photo" data-reveal>
+            <div class="manifesto__frame">
+              <img data-parallax="0.08" src="assets/img/ambiance/bulles.webp" alt="Eau pétillante versée dans une coupe, les bulles remontent" width="1400" height="933" loading="lazy">
+            </div>
+          </figure>
+
+          <div class="manifesto__text">
+            <h2 id="marque-titre" data-split>L’élégance des bulles, pour les plus beaux moments de partage.</h2>
+            <p class="lede" data-reveal>
+              fiama est une eau minérale pétillante qui trouve sa place sur les tables de fête, et sur toutes les autres : une touche de fraîcheur et d’élégance quand on reçoit.
+            </p>
+            <dl class="pillars">
+              <div data-reveal>
+                <dt>Pour la table</dt>
+                <dd>Une bouteille élégante et originale, qui participe à la décoration et se démarque des bouteilles d’eau classiques.</dd>
+              </div>
+              <div data-reveal style="--delay:100ms">
+                <dt>Sans alcool, sans sucre</dt>
+                <dd>Une alternative aux sodas trop sucrés et aux boissons alcoolisées, à l’apéritif comme pendant le repas.</dd>
+              </div>
+              <div data-reveal style="--delay:200ms">
+                <dt>Toute l’année</dt>
+                <dd>Noël et le Nouvel An, mais aussi les anniversaires, les repas de famille et les dîners entre amis.</dd>
+              </div>
+            </dl>
+            <p class="manifesto__todo">Eau minérale naturelle gazeuse, puisée à une source du Massif central.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. UNE BOUTEILLE, DEUX VIES (moment signature) ---------------------->
+    <section class="lives section on-deep" id="deux-vies" aria-labelledby="vies-titre">
+      <div class="wrap">
+        <header class="section-head lives__head">
+          <h2 id="vies-titre" data-split>Une bouteille, deux vies.</h2>
+          <p data-reveal>Une seconde vie, pleine de sens : la bouteille fiama se garde, et se transforme.</p>
+        </header>
+
+        <div class="lives__grid">
+          <div class="lives__stage">
+            <div class="arch-frame">
+              <div class="arch lives__arch" data-lives-stage>
+                <img class="is-active" data-life="0" src="assets/img/produits/bordeaux-packshot.webp" alt="La bouteille fermée par son bouchon eau pétillante" width="460" height="792" loading="lazy">
+                <img data-life="1" src="assets/img/produits/bordeaux-col-diffuseur.webp" alt="Le col de la bouteille coiffé du bouchon diffuseur" width="542" height="473" loading="lazy">
+                <img data-life="2" src="assets/img/produits/bordeaux-diffuseur-seul.webp" alt="La bouteille devenue diffuseur, avec ses bâtonnets" width="358" height="592" loading="lazy">
+              </div>
+            </div>
+            <div class="tint" role="group" aria-label="Teinte du verre">
+              <button type="button" aria-pressed="true" data-tint="bordeaux"><span class="tint__dot tint__dot--bordeaux"></span>Bordeaux</button>
+              <button type="button" aria-pressed="false" data-tint="cristal"><span class="tint__dot tint__dot--clair"></span>Clair</button>
+            </div>
+          </div>
+
+          <ol class="lives__steps" role="list">
+            <li class="lives__step is-active" data-step="0">
+              <span class="lives__num" aria-hidden="true">1</span>
+              <h3>Sur la table</h3>
+              <p>Pour vos repas et vos réceptions, la bouteille en verre cannelé se pose sur la table comme un objet de décoration. Le nom fiama est en relief dans le verre.</p>
+              <img class="lives__inline" src="assets/img/produits/bordeaux-relief.webp" alt="Le nom fiama en relief dans le verre bordeaux" width="384" height="397" loading="lazy">
+            </li>
+            <li class="lives__step" data-step="1">
+              <span class="lives__num" aria-hidden="true">2</span>
+              <h3>Un bouchon, puis l’autre</h3>
+              <p>Une fois la bouteille vide, le bouchon eau pétillante laisse sa place au bouchon diffuseur.</p>
+              <img class="lives__inline lives__inline--wide" src="assets/img/produits/bordeaux-bouchons.webp" alt="Le bouchon eau pétillante, plein, à côté du bouchon diffuseur, percé" width="542" height="220" loading="lazy">
+            </li>
+            <li class="lives__step" data-step="2">
+              <span class="lives__num" aria-hidden="true">3</span>
+              <h3>Dans la maison</h3>
+              <p>Avec des bâtonnets et du liquide parfumé, la bouteille devient un diffuseur de parfum. Le coffret cadeau livré à côté du pack contient une bouteille et tout ce qu’il faut.</p>
+              <img class="lives__inline" src="assets/img/produits/bordeaux-diffuseur-seul.webp" alt="La bouteille devenue diffuseur" width="358" height="592" loading="lazy">
+              <a class="link" href="offres.html">Voir le pack et son coffret cadeau</a>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. LA GAMME ---------------------------------------------------------->
+    <section class="range section" aria-labelledby="gamme-titre">
+      <div class="wrap">
+        <header class="section-head range__head">
+          <h2 id="gamme-titre" data-split>Deux teintes de verre.</h2>
+          <p data-reveal>Le même verre cannelé, teinté bordeaux ou laissé clair, et la même seconde vie une fois la bouteille vide.</p>
+        </header>
+        <div class="range__grid">
+          <div data-product="verre-bordeaux" data-variant="card"></div>
+          <div data-product="verre-clair" data-variant="card"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. LE COFFRET -------------------------------------------------------->
+    <section class="teaser on-brand" aria-labelledby="coffret-titre">
+      <div class="wrap teaser__grid">
+        <div class="teaser__text">
+          <h2 id="coffret-titre" data-split>Un pack pour la table, un coffret pour la seconde vie.</h2>
+
+          <div class="teaser__box" data-reveal aria-label="Contenu de l’offre">
+            <div class="teaser__part teaser__part--kit">
+              <span class="teaser__label">le pack</span>
+              <ul role="list">
+                <li>4 bouteilles</li>
+                <li>2 bougies</li>
+              </ul>
+            </div>
+            <span class="teaser__plus" aria-hidden="true">+</span>
+            <div class="teaser__part teaser__part--kit">
+              <span class="teaser__label">à côté, le coffret cadeau</span>
+              <ul role="list">
+                <li>1 bouteille</li>
+                <li>Bâtonnets diffuseurs</li>
+                <li>Liquide parfumé</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="teaser__buy" data-reveal>
+            <a class="btn btn--light" href="offres.html">Découvrir l’offre</a>
+            <span class="teaser__price">24,90 € l’offre, parfum figue et bois de cèdre</span>
+          </div>
+        </div>
+
+        <div class="teaser__collage" aria-hidden="true">
+          <div class="teaser__img teaser__img--a arch" data-reveal="arch"><img data-parallax="0.05" src="assets/img/produits/bordeaux-col-diffuseur.webp" alt="" width="542" height="473" loading="lazy"></div>
+          <div class="teaser__img teaser__img--b" data-parallax="-0.08"><img src="assets/img/produits/cristal-packshot.webp" alt="" width="460" height="792" loading="lazy"></div>
+          <div class="teaser__img teaser__img--c" data-parallax="0.12"><img src="assets/img/produits/bordeaux-dessus-diffuseur.webp" alt="" width="274" height="397" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. TOUTES LES FÊTES -------------------------------------------------->
+    <section class="moments section" id="moments" aria-labelledby="moments-titre">
+      <div class="wrap moments__head">
+        <h2 id="moments-titre" data-split>Pour toutes les fêtes, et pour les autres jours.</h2>
+        <div class="moments__nav">
+          <button type="button" class="round-btn" data-track-prev aria-label="Moments précédents">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button type="button" class="round-btn" data-track-next aria-label="Moments suivants">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <ul class="moments__track" role="list" data-track tabindex="0" aria-label="Les moments fiama, faites défiler horizontalement">
+        <li class="moment"><img src="assets/img/ambiance/reveillon.webp" alt="Des convives trinquent autour d’une table de Noël aux bougies" width="830" height="1024" loading="lazy"><p class="moment__card script">Noël</p></li>
+        <li class="moment"><img src="assets/img/ambiance/bulles.webp" alt="Une coupe remplie d’eau pétillante" width="1400" height="933" loading="lazy"><p class="moment__card script">Nouvel An</p></li>
+        <li class="moment"><img src="assets/img/ambiance/anniversaire.webp" alt="Une femme souffle les bougies de son gâteau d’anniversaire, entourée de ses proches" width="1100" height="1024" loading="lazy"><p class="moment__card script">Anniversaires</p></li>
+        <li class="moment"><img src="assets/img/ambiance/famille.webp" alt="Un repas de famille dans une cuisine lumineuse" width="760" height="1024" loading="lazy"><p class="moment__card script">Repas de famille</p></li>
+        <li class="moment"><img src="assets/img/ambiance/amis.webp" alt="Des amis trinquent à table" width="900" height="1197" loading="lazy"><p class="moment__card script">Dîners entre amis</p></li>
+        <li class="moment"><img src="assets/img/ambiance/diner.webp" alt="Un dîner simple, un verre d’eau pétillante à côté de l’assiette" width="815" height="1024" loading="lazy"><p class="moment__card script">Au quotidien</p></li>
+      </ul>
+    </section>
+
+    <!-- 7. LE FILM ------------------------------------------------------------>
+    <section class="film section on-brand" id="film" aria-labelledby="film-titre">
+      <div class="wrap">
+        <header class="section-head film__head">
+          <p class="film__eyebrow script" data-reveal>Le film</p>
+          <h2 id="film-titre" data-split>Faisons durer la flamme des instants précieux.</h2>
+          <p data-reveal>De Noël 2025 à Noël 2027 : une bouteille qu’on ne jette plus, et qui reste dans la famille.</p>
+        </header>
+        <div class="film__frame" data-reveal>
+          <video class="film__video" controls playsinline preload="metadata"
+                 poster="assets/video/fiama-film-pub-affiche.jpg" width="1920" height="1080"
+                 aria-describedby="film-desc">
+            <source src="assets/video/fiama-film-pub.mp4" type="video/mp4">
+            Votre navigateur ne lit pas la vidéo. <a href="assets/video/fiama-film-pub.mp4">Télécharger le film</a>.
+          </video>
+        </div>
+        <p class="film__desc" id="film-desc">Film publicitaire fiama, 1 min 16, avec son. Les paroles de la voix off sont sous-titrées dans l’image.</p>
+      </div>
+    </section>
+
+    <!-- 8. LANCEMENT --------------------------------------------------------->
+    <section class="launch" aria-labelledby="lancement-titre">
+      <div class="wrap launch__inner">
+        <h2 id="lancement-titre" data-reveal>Bientôt sur les tables de fête, partout en France.</h2>
+        <p data-reveal style="--delay:120ms">Lancement prévu pour Noël 2027, en grandes surfaces et en épiceries fines.</p>
+      </div>
+    </section>
+  </main>
+
+  <div data-site-footer></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui/layout.js"></script>
+  <script src="js/ui/cart-ui.js"></script>
+  <script src="js/ui/product-card.js"></script>
+  <script src="js/ui/motion.js"></script>
+  <script src="js/pages/home.js"></script>
+</body>
+</html>

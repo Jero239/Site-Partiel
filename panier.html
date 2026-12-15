@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panier, fiama eau pétillante</title>
+  <meta name="description" content="Votre panier fiama.">
+  <meta name="theme-color" content="#F7F1E6">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <script>
+    document.documentElement.classList.add("js");
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion-ok");
+  </script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/motion.css">
+  <link rel="stylesheet" href="css/pages/shop.css">
+</head>
+<body data-page="panier">
+  <div data-site-header></div>
+
+  <main id="contenu">
+    <header class="page-intro wrap">
+      <h1 data-split>Votre panier</h1>
+      <div class="page-intro__side">
+        <p class="page-intro__note">Paiement sécurisé, livraison offerte dès 30 € d’achat.</p>
+      </div>
+    </header>
+
+    <div class="cart-page wrap">
+      <section class="cart-page__lines" aria-label="Articles du panier" data-cart-lines></section>
+      <aside class="cart-page__summary" aria-labelledby="recap-titre" data-cart-summary>
+        <h2 id="recap-titre">Récapitulatif</h2>
+        <div data-cart-foot data-no-checkout></div>
+        <button class="btn btn--block" type="button" data-checkout>Valider la commande</button>
+        <a class="link" href="boutique.html">Continuer mes achats</a>
+        <div data-checkout-msg></div>
+      </aside>
+    </div>
+  </main>
+
+  <div data-site-footer></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui/layout.js"></script>
+  <script src="js/ui/cart-ui.js"></script>
+  <script src="js/pages/cart-page.js"></script>
+  <script src="js/ui/motion.js"></script>
+</body>
+</html>

@@ -1,0 +1,291 @@
+/* ==========================================================================
+   Nos offres : le pack et son coffret cadeau
+   ========================================================================== */
+
+/* --- 1. Héros ------------------------------------------------------------------ */
+.offer-hero {
+  padding-top: calc(var(--header-h) + var(--space-xl));
+  padding-bottom: var(--space-2xl);
+  background:
+    radial-gradient(70% 80% at 75% 55%, color-mix(in oklab, var(--c-rose) 20%, transparent), transparent 70%),
+    var(--c-bordeaux);
+  overflow: hidden;
+}
+.offer-hero__grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--space-l) var(--space-m); align-items: center; }
+.offer-hero__text { grid-column: 1 / span 5; display: grid; gap: var(--space-m); justify-items: start; }
+.offer-hero__kicker { font-size: 1.6rem; color: var(--c-or); line-height: 1; }
+.offer-hero h1 { font-size: clamp(3.2rem, 1.5rem + 6vw, 7rem); font-weight: 330; letter-spacing: -0.03em; }
+.offer-hero__price { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
+.offer-hero .stepper { color: var(--c-ivoire); }
+
+/* Deux objets côte à côte : le pack ouvert (bouteilles) et le coffret cadeau (kit) */
+.box {
+  grid-column: 7 / span 6;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 2.1fr 2.5rem 1fr;
+  align-items: end;
+  position: relative;
+}
+/* Le pack : un panier en carton, ouvert, avec sa poignée en arche */
+.box__pack {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  margin-top: 4rem;
+  border: 1px solid var(--c-or);
+  background: var(--c-bordeaux-nuit);
+  box-shadow: 0 50px 80px -40px rgb(0 0 0 / 0.65), inset 0 0 0 6px var(--c-bordeaux-nuit), inset 0 0 0 7px color-mix(in oklab, var(--c-or) 40%, transparent);
+}
+.box__pack::before {
+  content: "";
+  position: absolute;
+  left: 32%; right: 32%;
+  bottom: 100%;
+  height: 3.2rem;
+  border: 1px solid var(--c-or);
+  border-bottom: 0;
+  border-radius: var(--radius-arch);
+}
+.box__bottles {
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) 0.7fr;
+  gap: 3%;
+  padding: 7% 5% 0;
+  align-items: end;
+}
+.box__slot {
+  display: block;
+  height: 100%;
+  border-radius: 999px 999px 0 0;
+  overflow: hidden;
+  background: var(--c-bordeaux);
+}
+.box__slot img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+
+.box__plus {
+  align-self: center;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: var(--step-3);
+  color: var(--c-or);
+  line-height: 1;
+}
+
+/* Le coffret cadeau : plus petit, posé à côté ; son couvercle se soulève */
+.box__gift { position: relative; padding-top: 4.5rem; }
+.box__kit {
+  aspect-ratio: 5 / 6;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  align-items: end;
+  padding: 14% 10% 0;
+  background: var(--c-vert);
+  border: 1px solid var(--c-or);
+  box-shadow: 0 50px 80px -40px rgb(0 0 0 / 0.65);
+}
+.box__kit .box__slot { height: 100%; }
+/* Bougies (dans le pack) et diffuseur (dans le coffret) : icônes empilées */
+.box__candles, .box__tools { display: grid; gap: 0.6rem; justify-items: center; align-self: center; }
+.box__candles img, .box__tools img { width: 100%; max-width: 2.6rem; }
+.box__tools img { max-width: 3.2rem; }
+.box__lid {
+  position: absolute;
+  left: -7%; right: -7%;
+  top: 0;
+  height: 3.5rem;
+  display: grid;
+  place-items: center;
+  background: var(--c-bordeaux);
+  border: 1px solid var(--c-or);
+  box-shadow: 0 30px 40px -30px rgb(0 0 0 / 0.7);
+  transform: translateY(-0.25rem) rotate(4deg);
+  z-index: 2;
+}
+.box__lid img { width: 64%; max-width: 6rem; }
+
+/* Ouverture au chargement : le couvercle du coffret se soulève, le contenu apparaît */
+.motion-ok .box__lid { animation: lid-open 1.6s var(--ease-out) 300ms both; }
+@keyframes lid-open {
+  0%   { transform: translateY(4.5rem) rotate(0); }
+  35%  { transform: translateY(4.5rem) rotate(0); }
+  100% { transform: translateY(-0.25rem) rotate(4deg); }
+}
+.motion-ok .box__slot, .motion-ok .box__candles img, .motion-ok .box__tools img { animation: item-rise 900ms var(--ease-out) both; }
+.motion-ok .box__slot:nth-child(1) { animation-delay: 500ms; }
+.motion-ok .box__slot:nth-child(2) { animation-delay: 580ms; }
+.motion-ok .box__slot:nth-child(3) { animation-delay: 660ms; }
+.motion-ok .box__slot:nth-child(4) { animation-delay: 740ms; }
+.motion-ok .box__candles img:nth-child(1) { animation-delay: 820ms; }
+.motion-ok .box__candles img:nth-child(2) { animation-delay: 900ms; }
+.motion-ok .box__kit .box__slot { animation-delay: 1350ms; }
+.motion-ok .box__tools img:nth-child(1) { animation-delay: 1450ms; }
+.motion-ok .box__tools img:nth-child(2) { animation-delay: 1550ms; }
+@keyframes item-rise { from { opacity: 0; transform: translateY(30%); } }
+
+.box__legend {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 2.1fr 2.5rem 1fr;
+  margin-top: 1rem;
+  font-family: var(--font-script);
+  font-size: 1.5rem;
+  line-height: 1.2;
+  color: var(--c-or);
+  text-align: center;
+}
+.box__legend span { position: relative; padding-top: 0.9rem; }
+.box__legend span:last-child { grid-column: 3; }
+.box__legend span::before { content: ""; position: absolute; top: 0; left: 50%; width: 1px; height: 0.7rem; background: var(--c-or); }
+
+@media (max-width: 960px) {
+  .offer-hero__text, .box { grid-column: 1 / -1; }
+  .box { max-width: 38rem; width: 100%; justify-self: center; }
+}
+@media (max-width: 480px) {
+  .box, .box__legend { grid-template-columns: 2.1fr 1.6rem 1fr; }
+  .box__pack { margin-top: 3rem; }
+  .box__pack::before { height: 2.4rem; }
+  .box__gift { padding-top: 3.5rem; }
+  .box__lid { height: 2.6rem; }
+  .motion-ok .box__lid { animation-name: lid-open-s; }
+  .box__legend { font-size: 1.15rem; }
+}
+@keyframes lid-open-s {
+  0%, 35% { transform: translateY(3.5rem) rotate(0); }
+  100%    { transform: translateY(-0.25rem) rotate(4deg); }
+}
+
+/* --- 2. Contenu --------------------------------------------------------------- */
+.contents__grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: var(--space-m);
+  align-items: start;
+}
+.contents__plus {
+  align-self: center;
+  font-family: var(--font-display);
+  font-size: var(--step-4);
+  color: var(--c-or);
+}
+.group {
+  display: grid;
+  align-content: start;
+  gap: var(--space-l);
+  padding: var(--space-xl) var(--space-l) var(--space-l);
+  border-radius: 14rem 14rem var(--radius-s) var(--radius-s);
+}
+.group--drink { background: var(--c-ivoire-ombre); border: 1px solid color-mix(in oklab, var(--c-or) 45%, transparent); }
+.group__head { display: grid; gap: 0.5rem; text-align: center; justify-items: center; }
+.group__verb { font-size: 1.7rem; color: var(--c-rose); line-height: 1; }
+.group--scent .group__verb { color: var(--c-or); }
+.group__head h3 { font-size: var(--step-3); }
+.group__head p:not(.group__verb) { color: var(--ink-soft); display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; align-items: center; }
+.group--scent .group__head p:not(.group__verb) { color: inherit; opacity: 0.85; }
+.group__qty { font-feature-settings: "lnum"; color: var(--c-rose); }
+.group--scent .group__qty { color: var(--c-or); }
+
+.group__bottles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.75rem; }
+.group__bottles .arch { aspect-ratio: 1 / 2; }
+.group__bottles img { object-position: 50% 40%; }
+
+.group__kit { display: grid; gap: 0; }
+.group__kit li {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--line-on-brand);
+}
+.group__kit img { width: 3.5rem; height: 4.5rem; object-fit: contain; }
+.group__kit .group__bottle { width: 3.5rem; aspect-ratio: auto; height: 5.5rem; }
+.group__kit .group__bottle img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+.group--drink .group__kit li { border-top-color: color-mix(in oklab, var(--c-or) 45%, transparent); }
+.group__item::first-letter { text-transform: uppercase; }
+.group__head .group__item { color: inherit; margin: 0; }
+.group__item { font-family: var(--font-display); font-variation-settings: var(--display-axes); font-size: var(--step-1); line-height: 1.25; margin-bottom: 0.3rem; }
+.group__note { text-align: center; }
+
+/* Les éléments de chaque groupe arrivent l'un après l'autre */
+.motion-ok .group .group__bottles li, .motion-ok .group .group__kit li {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out);
+  transition-delay: calc(400ms + var(--i) * 110ms);
+}
+.motion-ok .group.is-in .group__bottles li, .motion-ok .group.is-in .group__kit li { opacity: 1; transform: none; }
+
+@media (max-width: 860px) {
+  .contents__grid { grid-template-columns: minmax(0, 1fr); }
+  .group { min-width: 0; }
+  .contents__plus { justify-self: center; line-height: 1; }
+  .group { padding: var(--space-l) var(--space-m) var(--space-m); border-radius: 10rem 10rem var(--radius-s) var(--radius-s); }
+}
+
+/* --- 3. Mode d'emploi ---------------------------------------------------------- */
+.howto__steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-l) var(--space-m); counter-reset: none; }
+.howto__steps li { display: grid; gap: 0.9rem; align-content: start; position: relative; }
+.howto__steps .arch { aspect-ratio: 3 / 3.7; background: var(--c-bordeaux-nuit); }
+.howto__steps h3 { font-size: var(--step-2); }
+.howto__steps p { opacity: 0.88; max-width: 26em; }
+.howto__num {
+  position: absolute;
+  top: 0.75rem; left: 0.75rem;
+  width: 2.75rem; height: 2.75rem;
+  display: grid; place-items: center;
+  background: var(--c-vert);
+  border: 1px solid var(--c-or);
+  border-radius: 999px 999px 0 0;
+  color: var(--c-or);
+  font-family: var(--font-display);
+  font-size: var(--step-1);
+}
+.howto__draft { opacity: 1 !important; }
+@media (max-width: 760px) {
+  .howto__steps { grid-template-columns: 1fr; }
+  .howto__steps .arch { aspect-ratio: 4 / 3.4; max-width: 26rem; }
+}
+
+/* --- 4. Détails ------------------------------------------------------------------ */
+.details__grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--space-m); }
+.details__grid h2 { grid-column: 1 / span 4; font-size: var(--step-4); color: var(--c-bordeaux); }
+.details__grid .specs { grid-column: 6 / span 7; }
+@media (max-width: 860px) { .details__grid h2, .details__grid .specs { grid-column: 1 / -1; } }
+
+/* --- 5. À l'unité ----------------------------------------------------------------- */
+.single { background: var(--c-sauge-pale); padding-block: var(--space-xl); }
+.single__inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-m); }
+.single h2 { font-size: var(--step-3); }
+.single__links { display: flex; flex-wrap: wrap; gap: var(--space-m); }
+.single__link {
+  display: flex; align-items: center; gap: 1rem;
+  padding-right: 1.25rem;
+  text-decoration: none;
+  font-family: var(--font-display);
+  font-variation-settings: var(--display-axes);
+  font-size: var(--step-1);
+}
+.single__link img { width: 4.5rem; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 999px 999px 0 0; transition: transform var(--dur-mid) var(--ease-out); }
+.single__link:hover img { transform: translateY(-4px); }
+.single__link:hover span { color: var(--c-rose-encre); }
+
+/* --- Barre d'achat fixe ------------------------------------------------------------ */
+.buybar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 40;
+  padding-block: 0.75rem calc(0.75rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line-on-brand);
+  transform: translateY(105%);
+  transition: transform var(--dur-mid) var(--ease-out);
+}
+.buybar.is-shown { transform: none; }
+.buybar__inner { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.buybar strong { font-family: var(--font-display); font-variation-settings: var(--display-axes); font-weight: 420; font-size: var(--step-1); margin-right: 0.6rem; }
+.buybar span { opacity: 0.85; font-size: var(--step--1); }
+@media (max-width: 520px) { .buybar p span { display: none; } }
+.buybar .btn { white-space: nowrap; }
+.group__detail { display: block; font-size: var(--step--1); line-height: 1.5; opacity: 0.8; }

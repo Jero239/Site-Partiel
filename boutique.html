@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boutique, fiama eau pétillante</title>
+  <meta name="description" content="Les bouteilles fiama en verre bordeaux ou clair, et le pack de quatre bouteilles et deux bougies avec son coffret cadeau diffuseur.">
+  <meta name="theme-color" content="#F7F1E6">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <script>
+    document.documentElement.classList.add("js");
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion-ok");
+  </script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/motion.css">
+  <link rel="stylesheet" href="css/pages/shop.css">
+</head>
+<body data-page="boutique">
+  <div data-site-header></div>
+
+  <main id="contenu">
+    <header class="page-intro wrap">
+      <h1 data-split>La boutique</h1>
+      <div class="page-intro__side" data-reveal>
+        <p class="lede">Deux teintes de verre, et une offre : le pack de quatre avec son coffret cadeau. Chaque bouteille se garde et devient ensuite diffuseur de parfum.</p>
+        <p class="page-intro__note">Livraison offerte dès 30 € d’achat, partout en France.</p>
+      </div>
+    </header>
+
+    <nav class="shop-index wrap" aria-label="Produits de la boutique" data-reveal>
+      <a href="#p-verre-bordeaux"><span class="shop-index__dot shop-index__dot--bordeaux"></span>Verre bordeaux</a>
+      <a href="#p-verre-clair"><span class="shop-index__dot shop-index__dot--clair"></span>Verre clair</a>
+      <a href="#p-coffret"><span class="shop-index__dot shop-index__dot--coffret"></span>Le pack et son coffret</a>
+    </nav>
+
+    <section class="shop-list" aria-label="Produits">
+      <div class="shop-row wrap" id="p-verre-bordeaux">
+        <div data-product="verre-bordeaux" data-variant="row" data-level="2"></div>
+      </div>
+      <div class="shop-row shop-row--flip wrap" id="p-verre-clair">
+        <div data-product="verre-clair" data-variant="row" data-level="2"></div>
+      </div>
+      <div class="shop-row shop-row--brand on-brand" id="p-coffret">
+        <div class="wrap">
+          <div data-product="coffret" data-variant="row" data-level="2"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop-after wrap" aria-labelledby="apres-titre">
+      <h2 id="apres-titre" data-reveal>Et quand la bouteille est vide ?</h2>
+      <p data-reveal>Le bouchon diffuseur la transforme en diffuseur à bâtonnets. Une seconde vie, pleine de sens.</p>
+      <a class="link" href="index.html#deux-vies" data-reveal>Voir comment</a>
+    </section>
+  </main>
+
+  <div data-site-footer></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui/layout.js"></script>
+  <script src="js/ui/cart-ui.js"></script>
+  <script src="js/ui/product-card.js"></script>
+  <script src="js/ui/motion.js"></script>
+</body>
+</html>

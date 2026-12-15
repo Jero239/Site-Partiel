@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nos offres : le pack et son coffret cadeau, fiama eau pétillante</title>
+  <meta name="description" content="L’offre fiama : un pack de quatre bouteilles et deux bougies et, à part, un coffret cadeau avec une bouteille, des bâtonnets diffuseurs et du liquide parfumé.">
+  <meta name="theme-color" content="#641C2B">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <script>
+    document.documentElement.classList.add("js");
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("motion-ok");
+  </script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/motion.css">
+  <link rel="stylesheet" href="css/pages/offers.css">
+</head>
+<body data-page="offres" data-header="clair">
+  <div data-site-header></div>
+
+  <main id="contenu">
+
+    <!-- 1. LE PACK ET SON COFFRET -------------------------------------------------------->
+    <section class="offer-hero on-brand" aria-labelledby="offre-titre">
+      <div class="wrap offer-hero__grid">
+        <div class="offer-hero__text">
+          <p class="offer-hero__kicker script">nos offres</p>
+          <h1 id="offre-titre" data-split>Le pack et son coffret</h1>
+          <p class="lede" data-reveal style="--delay:300ms">Un pack de quatre bouteilles et deux bougies pour la table. À côté, un coffret cadeau avec une bouteille et son diffuseur.</p>
+          <div class="offer-hero__price" data-reveal style="--delay:420ms" data-offer-price></div>
+          <div class="buy" data-reveal style="--delay:520ms" data-offer-buy>
+            <div class="stepper" data-stepper id="qty-coffret" data-min="1">
+              <button type="button" data-step="-1" aria-label="Retirer une unité" disabled>−</button>
+              <input type="number" inputmode="numeric" min="1" max="99" value="1" aria-label="Nombre d’offres">
+              <button type="button" data-step="1" aria-label="Ajouter une unité">+</button>
+            </div>
+            <button class="btn btn--light" type="button" data-add-to-cart="coffret" data-qty-from="#qty-coffret">
+              <span class="btn__label">Ajouter l’offre au panier</span><span class="btn__done">Ajouté</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Deux objets posés côte à côte : le pack (4 bouteilles + 2 bougies) et, à part, le coffret cadeau (1 bouteille + diffuseur) -->
+        <figure class="box" aria-label="Le pack avec quatre bouteilles et deux bougies, et à côté le coffret cadeau ouvert avec une bouteille, des bâtonnets et du liquide parfumé">
+          <div class="box__pack" aria-hidden="true">
+            <div class="box__bottles">
+              <span class="box__slot"><img src="assets/img/produits/bordeaux-packshot.webp" alt="" width="460" height="792"></span>
+              <span class="box__slot"><img src="assets/img/produits/cristal-packshot.webp" alt="" width="460" height="792"></span>
+              <span class="box__slot"><img src="assets/img/produits/bordeaux-packshot.webp" alt="" width="460" height="792"></span>
+              <span class="box__slot"><img src="assets/img/produits/cristal-packshot.webp" alt="" width="460" height="792"></span>
+              <span class="box__candles">
+                <img src="assets/icons/bougie.svg" alt="" width="40" height="60">
+                <img src="assets/icons/bougie.svg" alt="" width="40" height="60">
+              </span>
+            </div>
+          </div>
+          <span class="box__plus" aria-hidden="true">+</span>
+          <div class="box__gift" aria-hidden="true">
+            <div class="box__lid">
+              <img src="assets/brand/logo-clair.svg" alt="" width="200" height="50">
+            </div>
+            <div class="box__kit">
+            <span class="box__slot"><img src="assets/img/produits/bordeaux-packshot.webp" alt="" width="460" height="792"></span>
+              <span class="box__tools">
+                <img src="assets/icons/batonnets.svg" alt="" width="40" height="60">
+                <img src="assets/icons/liquide.svg" alt="" width="40" height="60">
+              </span>
+            </div>
+          </div>
+          <figcaption class="box__legend">
+            <span>le pack</span>
+            <span>le coffret cadeau</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. CE QUE CONTIENT L'OFFRE ---------------------------------------->
+    <section class="contents section" aria-labelledby="contenu-titre">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="contenu-titre" data-split>Ce que contient l’offre.</h2>
+          <p data-reveal>Deux contenants séparés : le pack pour la table, le coffret cadeau pour le diffuseur. Rien d’autre n’est inclus.</p>
+        </header>
+        <div class="contents__grid" data-offer-contents></div>
+      </div>
+    </section>
+
+    <!-- 3. MODE D'EMPLOI ------------------------------------------------------>
+    <section class="howto section on-deep" aria-labelledby="usage-titre">
+      <div class="wrap">
+        <header class="section-head">
+          <h2 id="usage-titre" data-split>De la table au salon, en trois gestes.</h2>
+        </header>
+        <ol class="howto__steps" role="list">
+          <li data-reveal>
+            <div class="arch"><img src="assets/img/produits/bordeaux-packshot.webp" alt="Bouteille fiama fermée par son bouchon eau pétillante" width="460" height="792" loading="lazy"></div>
+            <span class="howto__num" aria-hidden="true">1</span>
+            <h3>Servez</h3>
+            <p>Les bouteilles accompagnent vos repas, les bougies du pack décorent la table.</p>
+          </li>
+          <li data-reveal style="--delay:120ms">
+            <div class="arch"><img src="assets/img/produits/bordeaux-col-diffuseur.webp" alt="Le bouchon diffuseur posé sur le col de la bouteille" width="542" height="473" loading="lazy"></div>
+            <span class="howto__num" aria-hidden="true">2</span>
+            <h3>Changez le bouchon</h3>
+            <p>Une fois la bouteille vide, le bouchon diffuseur fourni dans le coffret remplace le bouchon eau pétillante.</p>
+          </li>
+          <li data-reveal style="--delay:240ms">
+            <div class="arch"><img src="assets/img/produits/bordeaux-diffuseur-seul.webp" alt="La bouteille devenue diffuseur avec ses bâtonnets" width="358" height="592" loading="lazy"></div>
+            <span class="howto__num" aria-hidden="true">3</span>
+            <h3>Parfumez</h3>
+            <p>Avec le coffret cadeau : versez le liquide parfumé, plantez les bâtonnets.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. LES DÉTAILS ---------------------------------------------------------->
+    <section class="details section" aria-labelledby="details-titre">
+      <div class="wrap details__grid">
+        <h2 id="details-titre" data-split>Les détails</h2>
+        <dl class="specs" data-reveal>
+          <div><dt>Le pack</dt><dd>4 bouteilles fiama de 75 cl, eau minérale pétillante produite en France, et 2 bougies</dd></div>
+          <div><dt>Le coffret cadeau</dt><dd>Séparé du pack : 1 bouteille fiama de 75 cl, des bâtonnets diffuseurs et du liquide parfumé pour les bâtonnets</dd></div>
+          <div><dt>Teinte du verre</dt><dd>Pack : 2 bouteilles bordeaux et 2 claires. Coffret : 1 bouteille bordeaux</dd></div>
+          <div><dt>Parfum</dt><dd>Figue et bois de cèdre, pour les bougies comme pour le liquide</dd></div>
+          <div><dt>Diffuseur</dt><dd>100 ml de liquide parfumé, 8 bâtonnets en rotin de 25 cm, bouchon diffuseur fourni</dd></div>
+          <div><dt>Bougies</dt><dd>2 bougies parfumées, environ 25 heures chacune</dd></div>
+          <div><dt>Prix</dt><dd>24,90 € l’offre complète</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 5. À L'UNITÉ ------------------------------------------------------------>
+    <section class="single" aria-labelledby="unite-titre">
+      <div class="wrap single__inner">
+        <h2 id="unite-titre" data-reveal>Aussi à l’unité</h2>
+        <div class="single__links">
+          <a class="single__link" href="produit.html?id=verre-bordeaux" data-reveal>
+            <img src="assets/img/produits/bordeaux-packshot.webp" alt="" width="460" height="792" loading="lazy">
+            <span>Verre bordeaux</span>
+          </a>
+          <a class="single__link" href="produit.html?id=verre-clair" data-reveal style="--delay:100ms">
+            <img src="assets/img/produits/cristal-packshot.webp" alt="" width="460" height="792" loading="lazy">
+            <span>Verre clair</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Barre d'achat qui apparaît quand le bouton du haut n'est plus visible -->
+  <div class="buybar on-brand" data-buybar hidden>
+    <div class="wrap buybar__inner">
+      <p><strong>Le pack et son coffret</strong> <span>4 bouteilles et 2 bougies + le coffret cadeau diffuseur</span></p>
+      <button class="btn btn--light" type="button" data-add-to-cart="coffret">
+        <span class="btn__label">Ajouter au panier</span><span class="btn__done">Ajouté</span>
+      </button>
+    </div>
+  </div>
+
+  <div data-site-footer></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui/layout.js"></script>
+  <script src="js/ui/cart-ui.js"></script>
+  <script src="js/pages/offers.js"></script>
+  <script src="js/ui/motion.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+/* ==========================================================================
+   Mouvement : apparitions, textes, parallaxe
+   Les classes ne s'appliquent que si JS est actif (html.js) et que
+   l'utilisateur n'a pas demandé à réduire les animations (html.motion-ok).
+   ========================================================================== */
+
+/* Apparition douce au défilement : réservée aux titres et blocs clés */
+.motion-ok [data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out);
+  transition-delay: var(--delay, 0ms);
+}
+.motion-ok [data-reveal].is-in { opacity: 1; transform: none; }
+
+/* Image qui se dévoile de bas en haut dans son arche */
+.motion-ok [data-reveal="arch"] {
+  opacity: 1;
+  transform: none;
+  clip-path: inset(100% 0 0 0 round 999px 999px 0 0);
+  transition: clip-path 1.3s var(--ease-out);
+}
+.motion-ok [data-reveal="arch"].is-in { clip-path: inset(0 0 0 0 round 999px 999px 0 0); }
+
+/* Titres découpés en lignes (js/ui/motion.js) : chaque ligne monte depuis un masque */
+.split-line { display: block; overflow: hidden; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.split-line > span { display: inline-block; }
+.motion-ok [data-split] .split-line > span {
+  transform: translateY(105%);
+  transition: transform 1.1s var(--ease-out);
+  transition-delay: calc(var(--line, 0) * 90ms + var(--delay, 0ms));
+}
+.motion-ok [data-split].is-in .split-line > span { transform: none; }
+
+/* Texte qui s'allume mot à mot avec le défilement (manifeste) */
+[data-scrub-words] .w { transition: opacity 200ms linear, color 200ms linear; }
+.motion-ok [data-scrub-words] .w { opacity: 0.18; }
+.motion-ok [data-scrub-words] .w.is-lit { opacity: 1; }
+
+/* Parallaxe : la valeur --py est posée par JS */
+.motion-ok [data-parallax] { transform: translate3d(0, var(--py, 0px), 0); will-change: transform; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Évite l'apparition furtive du titre avant son découpage */
+.motion-ok [data-split]:not(.is-split) { visibility: hidden; }
